@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1b100b" />
+  <meta name="description" content="Coffee Time — find your little coffee moment in Bais and Dumaguete." />
+  <title>Coffee Time | Find Your Moment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="homepage.css" />
+</head>
+<body class="is-loading">
+  <!-- COFFEE TIME GOLDEN HEAVEN LOADING SCREEN -->
+  <div class="coffee-loader" id="coffeeLoader" role="status" aria-live="polite" aria-label="Loading Coffee Time homepage">
+    <div class="loader-ambient loader-ambient-one" aria-hidden="true"></div>
+    <div class="loader-ambient loader-ambient-two" aria-hidden="true"></div>
+    <div class="loader-ring loader-ring-one" aria-hidden="true"></div>
+    <div class="loader-ring loader-ring-two" aria-hidden="true"></div>
+    <div class="loader-particles" id="loaderParticles" aria-hidden="true"></div>
+
+    <div class="loader-content">
+      <div class="loader-brand-emblem" aria-hidden="true">
+        <span class="loader-emblem-halo"></span>
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 18h25v12a9 9 0 0 1-9 9h-7a9 9 0 0 1-9-9V18Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+          <path d="M33 21h3.2a5.8 5.8 0 0 1 0 11.6H33M16 11c-2-2 2-4 0-6M24 11c-2-2 2-4 0-6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <p class="loader-kicker">A little pause. A lot of joy.</p>
+      <h1 class="loader-title">Coffee <span>Time</span></h1>
+      <p class="loader-message" id="loaderMessage">Brewing a warm welcome for you...</p>
+
+      <div class="loader-progress-track" role="progressbar" aria-label="Loading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="loaderProgressBar">
+        <span class="loader-progress-fill" id="loaderProgressFill"></span>
+      </div>
+      <div class="loader-progress-meta">
+        <span>PREPARING YOUR COFFEE ESCAPE</span>
+        <strong id="loaderPercent">0%</strong>
+      </div>
+
+      <div class="loader-credit">
+        <span class="loader-credit-line"></span>
+        <span>Created with care by LCC BSIT Students</span>
+        <span class="loader-credit-line"></span>
+      </div>
+    </div>
+  </div>
+  <noscript><style>.coffee-loader{display:none!important}body{overflow:auto!important}</style></noscript>
+
+  <div id="heart-cursor" aria-hidden="true">
+    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 28S3.5 20.2 3.5 11.7C3.5 6.2 10.2 3.3 16 9.4c5.8-6.1 12.5-3.2 12.5 2.3C28.5 20.2 16 28 16 28Z" fill="#B96D78" stroke="#F8E6DD" stroke-width="1.4"/><path d="M8.3 10.4c.8-2.2 3.1-3 5.1-1.8" stroke="#FBE9E1" stroke-width="1.4" stroke-linecap="round"/></svg>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="Coffee Time home">
+      <span class="brand-mark" aria-hidden="true" title="Coffee Time">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/>
+          <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 5c-1-1 1-2 0-3M12 5c-1-1 1-2 0-3"/>
+        </svg>
+      </span>
+      <span class="brand-name">Coffee <span>Time</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#story">Our Story</a>
+      <a href="#locations">Locations</a>
+      <a class="nav-admin" href="admin-login.html" aria-label="Open administrator login">Admin <span aria-hidden="true">✦</span></a>
+      <a class="nav-cta" href="menu.html">Order Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Your everyday coffee escape</p>
+        <h1>A little pause.<br />A lot of <em>joy.</em></h1>
+        <p class="hero-copy">Good coffee, comforting moments, and a cozy place to make every day feel a little warmer. Find your Coffee Time around Bais and Dumaguete.</p>
+        <div class="hero-actions">
+          <a class="button" href="#locations">Find a location <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg></a>
+          <a class="button light" href="menu.html">Order Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <p class="hero-note">Made for your moments <span>✦</span> Served with warmth</p>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><div><strong>Good<br />days start<br />here.</strong><small>Est. Coffee Time</small></div></div>
+      <div class="scroll-cue" aria-hidden="true"><span></span> Scroll to explore</div>
+    </section>
+
+    <section class="intro reveal" id="story">
+      <p class="section-kicker">Welcome to Coffee Time</p>
+      <h2>More than coffee.<br /><em>It's your moment.</em></h2>
+      <p>Whether you're catching up with friends, taking a quiet break, or grabbing your favorite cup on the go, there's always a little time for something good.</p>
+      <div class="ornament" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z"/><path d="M7 12c2-2 3-2 5 0s3 2 5 0"/></svg></div>
+    </section>
+
+    <section class="locations" id="locations">
+      <div class="bubble-layer" id="bubbleLayer" aria-hidden="true"></div>
+      <div class="locations-heading reveal">
+        <p class="section-kicker">Find your nearest cup</p>
+        <h2>Meet us at your<br /><em>favorite places.</em></h2>
+        <p>Look for Coffee Time at these mall locations. Choose a spot below to open its map and plan your visit.</p>
+      </div>
+
+      <div class="location-grid">
+        <article class="location-card reveal">
+          <div class="location-photo-wrap">
+            <img class="location-photo" src="malls/Metro.jpg" alt="Bais Metro Mall" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <span class="photo-fallback" aria-hidden="true">Add Metro.jpg<br />to malls/</span>
+          </div>
+          <h3>Bais Metro Mall</h3>
+          <p>Bais City, Negros Oriental</p>
+          <a class="map-button" href="https://www.google.com/maps/search/?api=1&query=Bais+Metro+Mall%2C+Bais+City%2C+Negros+Oriental%2C+Philippines" target="_blank" rel="noopener noreferrer">View Location <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg></a>
+        </article>
+
+        <article class="location-card reveal">
+          <div class="location-photo-wrap">
+            <img class="location-photo" src="malls/citymall.jpg" alt="CityMall Dumaguete" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <span class="photo-fallback" aria-hidden="true">Add citymall.jpg<br />to malls/</span>
+          </div>
+          <h3>Dumaguete CityMall</h3>
+          <p>Dumaguete City, Negros Oriental</p>
+          <a class="map-button" href="https://www.google.com/maps/search/?api=1&query=CityMall+Dumaguete%2C+Dumaguete+City%2C+Negros+Oriental%2C+Philippines" target="_blank" rel="noopener noreferrer">View Location <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg></a>
+        </article>
+
+        <article class="location-card reveal">
+          <div class="location-photo-wrap">
+            <img class="location-photo" src="malls/leeplaza.jpg" alt="Lee Plaza" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <span class="photo-fallback" aria-hidden="true">Add leeplaza.jpg<br />to malls/</span>
+          </div>
+          <h3>Lee Plaza</h3>
+          <p>Dumaguete City, Negros Oriental</p>
+          <a class="map-button" href="https://www.google.com/maps/search/?api=1&query=Lee+Plaza%2C+Dumaguete+City%2C+Negros+Oriental%2C+Philippines" target="_blank" rel="noopener noreferrer">View Location <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg></a>
+        </article>
+
+        <article class="location-card reveal">
+          <div class="location-photo-wrap">
+            <img class="location-photo" src="malls/robinson.jpg" alt="Robinsons Place Dumaguete" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <span class="photo-fallback" aria-hidden="true">Add robinson.jpg<br />to malls/</span>
+          </div>
+          <h3>Robinsons Place</h3>
+          <p>Dumaguete City, Negros Oriental</p>
+          <a class="map-button" href="https://www.google.com/maps/search/?api=1&query=Robinsons+Place+Dumaguete%2C+Dumaguete+City%2C+Negros+Oriental%2C+Philippines" target="_blank" rel="noopener noreferrer">View Location <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14 21 3M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="order-copy reveal">
+        <p class="section-kicker">Your next favorite is waiting</p>
+        <h2>Make today a little<br /><em>more delicious.</em></h2>
+        <p>Ready for your Coffee Time moment? Explore the menu and find something you'll love.</p>
+        <a class="button" href="menu.html">Order Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="order-small">Good coffee. Good company. Good moments.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home" aria-label="Coffee Time home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/>
+          <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 5c-1-1 1-2 0-3M12 5c-1-1 1-2 0-3"/>
+        </svg>
+      </span>
+      <span class="brand-name">Coffee <span>Time</span></span>
+    </a>
+    <div class="footer-note">© <span id="year"></span> Coffee Time. Made for your moments.</div>
+    <div class="school-credit">
+      <img src="schoollogo/schoollogo.jpg" alt="La Consolacion College Bais school logo" />
+      <div>
+        <span class="credit-label">Website designed and developed by</span>
+        <strong>BSIT Students</strong>
+        <span class="credit-school">La Consolacion College Bais</span>
+      </div>
+    </div>
+    <a class="back-to-top" href="#home">Back to top ↑</a>
+  </footer>
+  <script src="homepage.js" defer></script>
+</body>
+</html>
